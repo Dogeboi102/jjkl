@@ -1,0 +1,12 @@
+{
+  "enabled": true,
+  "maxLevel": 5,
+  "minRarity": "LEGENDARY",
+  "school": "irons_spellbooks:ender",
+  "cooldownSeconds": 180,
+  "manaPerCastMultiplier": 3.5,
+  "castTime": 60,
+  "castType": "LONG",
+  "isLootable": true,
+  "isScrollable": true
+}

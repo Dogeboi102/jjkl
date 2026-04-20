@@ -1,0 +1,34 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+modId = "malevolent_shrine"
+version = "1.0.0"
+displayName = "Malevolent Shrine - JJK Domain Expansion"
+description = '''
+Adds the Domain Expansion: Malevolent Shrine from Jujutsu Kaisen as a powerful legendary spell
+for Iron's Spells 'n Spellbooks. Cleave and Dismantle everything in your vicinity!
+'''
+authors = "YourNameHere"
+
+[[dependencies.malevolent_shrine]]
+    modId = "irons_spellbooks"
+    type = "required"
+    versionRange = "[3.0,)"
+    ordering = "AFTER"
+    side = "BOTH"
+
+[[dependencies.malevolent_shrine]]
+    modId = "neoforge"
+    type = "required"
+    versionRange = "[21.1,)"
+    ordering = "NONE"
+    side = "BOTH"
+
+[[dependencies.malevolent_shrine]]
+    modId = "minecraft"
+    type = "required"
+    versionRange = "[1.21.1,)"
+    ordering = "NONE"
+    side = "BOTH"

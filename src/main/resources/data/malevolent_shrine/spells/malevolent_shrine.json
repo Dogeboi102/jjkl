@@ -1,0 +1,12 @@
+{
+  "enabled": true,
+  "maxLevel": 5,
+  "minRarity": "LEGENDARY",
+  "school": "irons_spellbooks:blood",
+  "cooldownSeconds": 120,
+  "manaPerCastMultiplier": 3.0,
+  "castTime": 60,
+  "castType": "LONG",
+  "isLootable": true,
+  "isScrollable": true
+}
